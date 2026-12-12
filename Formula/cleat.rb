@@ -59,8 +59,8 @@
 class Cleat < Formula
   desc "Durable workflow engine that runs workflows compiled to WebAssembly"
   homepage "https://github.com/cleat-team/cleat"
-  url "https://github.com/cleat-team/cleat/archive/refs/tags/v0.7.0.tar.gz"
-  sha256 "660babf2f14722d000269f5f3d987f94055cf9857b2085c3e36784e205dfae58"
+  url "https://github.com/cleat-team/cleat/archive/refs/tags/v0.7.1.tar.gz"
+  sha256 "f0df165e8ae11a96514f253e39f29efa586761dde207fb8e99b51545411f7da3"
   license "Apache-2.0"
   head "https://github.com/cleat-team/cleat.git", branch: "develop"
 
